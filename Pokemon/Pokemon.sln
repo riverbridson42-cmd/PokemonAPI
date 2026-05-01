@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pokemon", "Pokemon\Pokemon.csproj", "{69800BB7-6BA2-44BF-90CB-6A9E828A352B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokeApi.NET", "..\PokeApi.NET-v2\PokeApi.NET\PokeApi.NET.csproj", "{C17F6275-FE6F-4650-C495-D627053CA6CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{69800BB7-6BA2-44BF-90CB-6A9E828A352B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69800BB7-6BA2-44BF-90CB-6A9E828A352B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69800BB7-6BA2-44BF-90CB-6A9E828A352B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69800BB7-6BA2-44BF-90CB-6A9E828A352B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C17F6275-FE6F-4650-C495-D627053CA6CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C17F6275-FE6F-4650-C495-D627053CA6CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C17F6275-FE6F-4650-C495-D627053CA6CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C17F6275-FE6F-4650-C495-D627053CA6CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C54FD453-E748-454C-8DC5-3896C158F504}
+	EndGlobalSection
+EndGlobal
